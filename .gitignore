@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# SQLite runtime databases
+*.db
+*.db-shm
+*.db-wal
+app/backend/data/
+
+# Node / Vite
+node_modules/
+.vite/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local mirror lockfiles (keep pyproject.toml & package.json registry-agnostic)
+app/backend/uv.lock
+app/frontend/package-lock.json
+
+# IDE / Copilot runtime artifacts
+.github/modernize/
